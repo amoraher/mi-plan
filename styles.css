@@ -90,3 +90,6 @@ footer p{margin:0 0 8px}
 #frm{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:20px 16px calc(28px + env(safe-area-inset-bottom));max-height:92%;overflow:auto}
 #frm h2{font-size:28px;margin-bottom:8px}
 .tform{background:var(--box);border-radius:16px;padding:4px 14px 14px}
+.inst{margin:8px 16px 0;padding:14px 16px;border-radius:16px;background:var(--box)}
+.inst p{margin:0 0 8px}
+.inst[hidden]{display:none}

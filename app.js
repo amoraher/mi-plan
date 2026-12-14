@@ -208,6 +208,13 @@ $('ex').addEventListener('click', exportData);
 $('im').addEventListener('change', importData);
 window.addEventListener('hashchange', route);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') loadPlan(); });
+// Instalación: botón propio cuando Chrome lo permite; si no, instrucciones.
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+let deferred = null;
+if (!standalone) $('ib').hidden = false;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; $('inst').hidden = false; });
+$('inst').addEventListener('click', async () => { if (!deferred) return; deferred.prompt(); const r = await deferred.userChoice.catch(() => null); deferred = null; $('inst').hidden = true; if (r && r.outcome === 'accepted') $('ib').hidden = true; });
+window.addEventListener('appinstalled', () => { $('ib').hidden = true; });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 route();
 loadPlan();
