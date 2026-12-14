@@ -44,11 +44,20 @@
 <div id="dlg" hidden>
 <form id="frm" novalidate>
   <h2 id="ft">Apuntar</h2>
-  <label for="fq">Qué</label><input id="fq" type="text" autocomplete="off" placeholder="Reunión de departamento">
-  <div class="two"><div><label for="fd">Día</label><input id="fd" type="date"></div><div><label for="fh">Hora (opcional)</label><input id="fh" type="time"></div></div>
-  <label>Tipo</label><div class="seg"><button type="button" id="k1">Trabajo</button><button type="button" id="k2">Personal</button></div>
-  <label class="ck"><input type="checkbox" id="fg"> Afecta al gimnasio</label>
-  <label class="ck" id="fdn"><input type="checkbox" id="fx"> Hecho</label>
+  <div class="seg" id="mseg"><button type="button" id="m1">Agenda</button><button type="button" id="m2">Sesión de gimnasio</button></div>
+  <div id="ablk">
+    <label for="fq">Qué</label><input id="fq" type="text" autocomplete="off" placeholder="Reunión de departamento">
+  </div>
+  <div class="two"><div><label for="fd">Día</label><input id="fd" type="date"></div><div><label for="fh">Hora</label><input id="fh" type="time"></div></div>
+  <div id="ablk2">
+    <label>Tipo</label><div class="seg"><button type="button" id="k1">Trabajo</button><button type="button" id="k2">Personal</button></div>
+    <label class="ck"><input type="checkbox" id="fg"> Afecta al gimnasio</label>
+    <label class="ck" id="fdn"><input type="checkbox" id="fx"> Hecho</label>
+  </div>
+  <div id="gblk" hidden>
+    <label>Clase</label><div class="seg seg3"><button type="button" id="c1">Strength</button><button type="button" id="c2">Hybrid</button><button type="button" id="c3">Gymnastics</button></div>
+    <label class="ck"><input type="checkbox" id="gdone"> Ya la he hecho</label>
+  </div>
   <div id="fe" class="err"></div>
   <div class="acts"><button type="submit" id="sv" class="hb main">Guardar</button><button type="button" id="cn" class="hb">Cancelar</button><button type="button" id="dl" class="hb warn">Borrar</button></div>
 </form>

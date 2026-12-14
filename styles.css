@@ -75,6 +75,9 @@ form input[type=text],form input[type=date],form input[type=time],form input[typ
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .seg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:4px}
 #frm .seg{grid-template-columns:1fr 1fr}
+#frm .seg.seg3{grid-template-columns:1fr 1fr 1fr}
+#mseg{margin-bottom:4px}
+.xq{border:0;background:none;color:var(--soft);font-weight:600;min-height:40px;padding:0 8px;cursor:pointer;text-decoration:underline}
 .seg button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--box);font-weight:600;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .ck{display:flex!important;align-items:center;gap:10px;min-height:44px;font-weight:500!important}
