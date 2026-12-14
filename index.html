@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15171a">
+<title>Mi plan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Mi plan</h1>
+  <button id="add" class="hb main" type="button">Apuntar</button>
+</header>
+<div id="st"></div>
+<nav>
+  <a href="#hoy" id="t-hoy">Hoy</a><a href="#semana" id="t-semana">Semana</a><a href="#agenda" id="t-agenda">Agenda</a><a href="#tension" id="t-tension">Tensión</a>
+</nav>
+<main>
+  <section id="v-hoy"><p class="day">Cargando tu plan…</p></section>
+  <section id="v-semana" hidden></section>
+  <section id="v-agenda" hidden></section>
+  <section id="v-tension" hidden></section>
+</main>
+<footer>
+  <h3>Tus datos</h3>
+  <p>Tus marcas, tu agenda y tus tomas de tensión se guardan solo en este móvil. El plan del gimnasio lo actualiza Claude cuando le cuentas un cambio.</p>
+  <div class="acts">
+    <button type="button" id="cp" class="hb">Copiar resumen para Claude</button>
+    <button type="button" id="ex" class="hb">Guardar copia de seguridad</button>
+    <label class="hb file">Recuperar copia<input type="file" id="im" accept="application/json,.json"></label>
+  </div>
+  <p id="fmsg" class="w"></p>
+</footer>
+
+<div id="dlg" hidden>
+<form id="frm" novalidate>
+  <h2 id="ft">Apuntar</h2>
+  <label for="fq">Qué</label><input id="fq" type="text" autocomplete="off" placeholder="Reunión de departamento">
+  <div class="two"><div><label for="fd">Día</label><input id="fd" type="date"></div><div><label for="fh">Hora (opcional)</label><input id="fh" type="time"></div></div>
+  <label>Tipo</label><div class="seg"><button type="button" id="k1">Trabajo</button><button type="button" id="k2">Personal</button></div>
+  <label class="ck"><input type="checkbox" id="fg"> Afecta al gimnasio</label>
+  <label class="ck" id="fdn"><input type="checkbox" id="fx"> Hecho</label>
+  <div id="fe" class="err"></div>
+  <div class="acts"><button type="submit" id="sv" class="hb main">Guardar</button><button type="button" id="cn" class="hb">Cancelar</button><button type="button" id="dl" class="hb warn">Borrar</button></div>
+</form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

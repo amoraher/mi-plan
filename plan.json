@@ -1,0 +1,789 @@
+{
+ "actualizado": "2026-12-14",
+ "inicio": "2026-12-14",
+ "final": "2027-06-15",
+ "horario": "Strength lunes, miércoles y viernes a las 17:00 (plan B: 18:15). Desde el 13 de abril, además Hybrid el martes a las 17:00.",
+ "semanas": [
+  {
+   "inicio": "2026-12-14",
+   "nombre": "S1 · 14–20 dic",
+   "bloque": "Hábito",
+   "objetivo": 2,
+   "minimo": 1
+  },
+  {
+   "inicio": "2026-12-21",
+   "nombre": "S2 · 21–27 dic",
+   "bloque": "Hábito",
+   "objetivo": 2,
+   "minimo": 1
+  },
+  {
+   "inicio": "2026-12-28",
+   "nombre": "S3 · 28 dic–3 ene",
+   "bloque": "Hábito",
+   "objetivo": 2,
+   "minimo": 0
+  },
+  {
+   "inicio": "2027-01-04",
+   "nombre": "S4 · 4–10 ene",
+   "bloque": "Hábito",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-01-11",
+   "nombre": "S5 · 11–17 ene",
+   "bloque": "Hábito",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-01-18",
+   "nombre": "S6 · 18–24 ene",
+   "bloque": "Hábito",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-01-25",
+   "nombre": "S7 · 25–31 ene",
+   "bloque": "Hábito",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-02-01",
+   "nombre": "S8 · 1–7 feb",
+   "bloque": "Hábito",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-02-08",
+   "nombre": "S9 · 8–14 feb",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-02-15",
+   "nombre": "S10 · 15–21 feb",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-02-22",
+   "nombre": "S11 · 22–28 feb",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-03-01",
+   "nombre": "S12 · 1–7 mar",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-03-08",
+   "nombre": "S13 · 8–14 mar",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-03-15",
+   "nombre": "S14 · 15–21 mar",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-03-22",
+   "nombre": "S15 · 22–28 mar",
+   "bloque": "Progresión",
+   "objetivo": 2,
+   "minimo": 0
+  },
+  {
+   "inicio": "2027-03-29",
+   "nombre": "S16 · 29 mar–4 abr",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-04-05",
+   "nombre": "S17 · 5–11 abr",
+   "bloque": "Progresión",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-04-12",
+   "nombre": "S18 · 12–18 abr",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-04-19",
+   "nombre": "S19 · 19–25 abr",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-04-26",
+   "nombre": "S20 · 26 abr–2 may",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-05-03",
+   "nombre": "S21 · 3–9 may",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-05-10",
+   "nombre": "S22 · 10–16 may",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-05-17",
+   "nombre": "S23 · 17–23 may",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-05-24",
+   "nombre": "S24 · 24–30 may",
+   "bloque": "Consolidación",
+   "objetivo": 4,
+   "minimo": 3
+  },
+  {
+   "inicio": "2027-05-31",
+   "nombre": "S25 · 31 may–6 jun",
+   "bloque": "Consolidación",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-06-07",
+   "nombre": "S26 · 7–13 jun",
+   "bloque": "Consolidación",
+   "objetivo": 3,
+   "minimo": 2
+  },
+  {
+   "inicio": "2027-06-14",
+   "nombre": "S27 · 14–20 jun",
+   "bloque": "Consolidación",
+   "objetivo": 2,
+   "minimo": 1
+  }
+ ],
+ "sesiones": [
+  {
+   "fecha": "2026-12-16",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Si no puedes, alternativa: jueves 17, Hybrid a las 17:00."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "10:45",
+   "clase": "Strength",
+   "nota": "Ya de vacaciones."
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "",
+   "clase": "Actividad libre",
+   "nota": "Actividad libre: caminar o rutina corta sin material."
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "",
+   "clase": "Actividad libre",
+   "nota": "Actividad libre: caminar o rutina corta sin material."
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:45",
+   "clase": "Strength",
+   "nota": "Vuelta de vacaciones."
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "10:45",
+   "clase": "Hybrid",
+   "nota": "Víspera de Reyes: solo mañana. Alternativa: jueves 7 a las 10:45."
+  },
+  {
+   "fecha": "2027-01-08",
+   "hora": "10:45",
+   "clase": "Strength",
+   "nota": "Último día de vacaciones del colegio."
+  },
+  {
+   "fecha": "2027-01-11",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Comodín para recuperar: jueves a las 10:45 (Hybrid)."
+  },
+  {
+   "fecha": "2027-01-13",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-01-15",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-01-18",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Comodín para recuperar: jueves a las 10:45 (Hybrid)."
+  },
+  {
+   "fecha": "2027-01-20",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-01-22",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-01-25",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "2.º cuatrimestre: revisar con el nuevo horario de la ULL."
+  },
+  {
+   "fecha": "2027-01-27",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-01-29",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-01",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-03",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-05",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Balance del bloque 1 y medición el domingo 7."
+  },
+  {
+   "fecha": "2027-02-08",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Carnaval, sin colegio: o a las 10:45 si la ULL lo permite."
+  },
+  {
+   "fecha": "2027-02-10",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Carnaval, sin colegio: o a las 10:45 si la ULL lo permite."
+  },
+  {
+   "fecha": "2027-02-12",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-15",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-17",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Junta de 2.º Bach a las 14:00."
+  },
+  {
+   "fecha": "2027-02-19",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-22",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-24",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-02-26",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-01",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-03",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-05",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-08",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-10",
+   "hora": "18:15",
+   "clase": "Strength",
+   "nota": "Junta de evaluación a las 16:30."
+  },
+  {
+   "fecha": "2027-03-12",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-15",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-17",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-19",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-23",
+   "hora": "",
+   "clase": "Actividad libre",
+   "nota": "Actividad libre: caminar o rutina corta sin material."
+  },
+  {
+   "fecha": "2027-03-25",
+   "hora": "",
+   "clase": "Actividad libre",
+   "nota": "Actividad libre: caminar o rutina corta sin material."
+  },
+  {
+   "fecha": "2027-03-29",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-03-31",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-02",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-05",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-07",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-09",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-12",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-13",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": "Primer Hybrid fijo del martes (sobre todo cardio)."
+  },
+  {
+   "fecha": "2027-04-14",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-16",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-19",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-20",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-21",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-23",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-26",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-27",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-28",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-04-30",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-03",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-04",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-05",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-07",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-10",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-11",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-12",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-14",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Junta final de 2.º Bach a las 14:00."
+  },
+  {
+   "fecha": "2027-05-17",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-18",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-19",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-21",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-24",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-25",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-26",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-05-28",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-06-01",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": "Lunes 31 festivo (Día de Canarias): gimnasio cerrado."
+  },
+  {
+   "fecha": "2027-06-02",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-06-04",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Jueves 3 festivo en La Orotava."
+  },
+  {
+   "fecha": "2027-06-07",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-06-09",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": "Junta final de 1.º Bach (hora por confirmar): si choca, a las 18:15."
+  },
+  {
+   "fecha": "2027-06-11",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-06-14",
+   "hora": "17:00",
+   "clase": "Strength",
+   "nota": ""
+  },
+  {
+   "fecha": "2027-06-15",
+   "hora": "17:00",
+   "clase": "Hybrid",
+   "nota": "EVALUACIÓN FINAL: medición por la mañana. Junta a las 14:00."
+  }
+ ],
+ "avisos": [
+  {
+   "fecha": "2027-01-06",
+   "hora": "",
+   "que": "Festivo: Reyes",
+   "efecto": "Gimnasio cerrado."
+  },
+  {
+   "fecha": "2027-02-02",
+   "hora": "",
+   "que": "Festivo en Tenerife: Candelaria",
+   "efecto": "Gimnasio cerrado (no había sesión)."
+  },
+  {
+   "fecha": "2027-02-08",
+   "hora": "",
+   "que": "Carnaval: sin clases en el colegio (8, 9 y 10)",
+   "efecto": "Mañanas libres: Strength 10:45 el lunes 8 y el miércoles 10 si la ULL lo permite."
+  },
+  {
+   "fecha": "2027-02-17",
+   "hora": "14:00",
+   "que": "Junta de evaluación: 2.º Bach",
+   "efecto": "Probablemente sin efecto (Strength 17:00)."
+  },
+  {
+   "fecha": "2027-03-09",
+   "hora": "16:30",
+   "que": "Junta de evaluación: 2.º ESO B, 3.º ESO, 1.º y 2.º Primaria",
+   "efecto": "Sin efecto (martes sin gimnasio en el bloque 2)."
+  },
+  {
+   "fecha": "2027-03-10",
+   "hora": "16:30",
+   "que": "Junta de evaluación: 4.º ESO, 1.º Bach, 3.º y 4.º Primaria",
+   "efecto": "Strength a las 18:15."
+  },
+  {
+   "fecha": "2027-05-06",
+   "hora": "14:00",
+   "que": "2.º Bach: calificar pendientes",
+   "efecto": ""
+  },
+  {
+   "fecha": "2027-05-14",
+   "hora": "14:00",
+   "que": "Junta final: 2.º Bach",
+   "efecto": "Probablemente sin efecto (Strength 17:00)."
+  },
+  {
+   "fecha": "2027-05-31",
+   "hora": "",
+   "que": "Festivo: Día de Canarias",
+   "efecto": "Gimnasio cerrado: esa semana, Hybrid el martes 1."
+  },
+  {
+   "fecha": "2027-06-03",
+   "hora": "",
+   "que": "Festivo local en La Orotava (infraoctava del Corpus)",
+   "efecto": "No hay sesión prevista ese día."
+  },
+  {
+   "fecha": "2027-06-03",
+   "hora": "14:00",
+   "que": "2.º Bach extraordinaria: calificar pendientes",
+   "efecto": "Confirmar fecha: coincide con el festivo."
+  },
+  {
+   "fecha": "2027-06-09",
+   "hora": "",
+   "que": "Junta final: 1.º Bach (hora por confirmar)",
+   "efecto": "Si choca, Strength a las 18:15."
+  },
+  {
+   "fecha": "2027-06-10",
+   "hora": "14:00",
+   "que": "2.º Bach extraordinaria: calificar",
+   "efecto": ""
+  },
+  {
+   "fecha": "2027-06-15",
+   "hora": "14:00",
+   "que": "Junta final: 2.º ESO B, 3.º ESO, 1.º y 2.º Primaria",
+   "efecto": "Día de la evaluación final del plan."
+  },
+  {
+   "fecha": "2027-06-16",
+   "hora": "14:00",
+   "que": "Junta final: 4.º ESO, 3.º y 4.º Primaria",
+   "efecto": ""
+  }
+ ]
+}
